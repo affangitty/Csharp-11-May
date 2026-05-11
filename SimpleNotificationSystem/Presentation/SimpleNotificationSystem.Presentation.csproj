@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessLayer\SimpleNotificationSystem.BusinessLayer.csproj" />
+    <ProjectReference Include="..\DataAccessLayer\SimpleNotificationSystem.DataAccessLayer.csproj" />
+    <ProjectReference Include="..\NotificationSenders\SimpleNotificationSystem.NotificationSenders.csproj" />
+    <ProjectReference Include="..\Models\SimpleNotificationSystem.Models.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
